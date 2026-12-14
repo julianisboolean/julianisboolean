@@ -21,20 +21,3 @@ Chrome extension that brings syntax-highlighted, dark IDE-style code blocks dire
 
 Floating status pill for Claude Code.
 
----
-## stack
-
----
-
-## stats
-
-<table align="center">
-  <tr>
-    <td>
-      <img height="170" src="https://github-readme-stats.shion.dev/api/top-langs/?username=juuli6nn&theme=swift&hide_border=true&include_all_commits=true&count_private=true&layout=compact"/>
-    </td>
-    <td>
-      <img height="170" src="https://streak-stats.demolab.com/?user=juuli6nn&theme=swift&hide_border=true"/>
-    </td>
-  </tr>
-</table>
