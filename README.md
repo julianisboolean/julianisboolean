@@ -15,7 +15,7 @@
 
 [Codocs](https://github.com/juuli6nn/Codocs) · `JavaScript` `CSS` `HTML`
 
-Chrome extension that brings syntax-highlighted, dark IDE-style code blocks directly into Google Docs. No copy-pasting into external tools — format in place.
+IDE-style code blocks for Google Docs.
 
 [claude-indicator](https://github.com/juuli6nn/claude-indicator) · `Python` 
 
